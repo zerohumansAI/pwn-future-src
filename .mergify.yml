@@ -12,4 +12,4 @@ queue_rules:
     merge_conditions: []
     batch_size: 2
     batch_max_wait_time: 5 s
-    merge_method: merge
+    merge_method: merge-batch
